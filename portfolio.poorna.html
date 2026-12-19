@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poorna Sri M | IT Student Portfolio</title>
+<meta name="claude:search" content="A dark, minimal personal portfolio for Poorna Sri M, a second-year B.Sc. Information Technology student. It has about, education, skills, internship, strengths, interests and contact sections with emerald green accents and glow effects. Similar to a student resume website or personal landing page.">
+<style>
+:root{--bg:#0a0c0b;--card:#111513;--line:#1f2924;--text:#fff;--muted:#a3b0a9;--em:#10b981;--em2:#34d399;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(10,12,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:700;letter-spacing:.5px}.logo span{color:var(--em)}
+.links{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.links a{color:var(--muted);font-size:.93rem;position:relative;transition:color .25s}
+.links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--em);transition:width .3s}
+.links a:hover,.links a.on{color:#fff}.links a:hover::after,.links a.on::after{width:100%}
+.burger{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+section{padding:96px 0;position:relative}
+.eyebrow{color:var(--em);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:.4rem 0 2.2rem;letter-spacing:-.02em}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--em);border-radius:3px;margin-top:14px}
+.hero{min-height:92vh;display:flex;align-items:center;overflow:hidden;padding:80px 0}
+.hero::before{content:"";position:absolute;width:620px;height:620px;right:-180px;top:-120px;background:radial-gradient(circle,rgba(16,185,129,.22),transparent 65%);animation:float 9s ease-in-out infinite}
+.hero::after{content:"";position:absolute;width:420px;height:420px;left:-160px;bottom:-140px;background:radial-gradient(circle,rgba(52,211,153,.12),transparent 65%);animation:float 11s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translateY(30px) scale(1.06)}}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);padding:7px 16px;border-radius:99px;font-size:.85rem;color:var(--muted)}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--em);box-shadow:0 0 0 0 var(--em);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}}
+h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;margin:22px 0 16px;letter-spacing:-.03em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--em),var(--em2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:580px;color:var(--muted);font-size:1.12rem}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{padding:13px 26px;border-radius:12px;font-weight:600;transition:transform .25s,box-shadow .25s,background .25s;border:1px solid var(--em)}
+.btn.p{background:var(--em);color:#04120c}.btn.p:hover{box-shadow:0 0 28px rgba(16,185,129,.55);transform:translateY(-3px)}
+.btn.s{color:#fff}.btn.s:hover{background:rgba(16,185,129,.12);transform:translateY(-3px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(16,185,129,.55);box-shadow:0 12px 40px rgba(16,185,129,.12)}
+.grid{display:grid;gap:20px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+.about p{color:var(--muted);margin:0 0 14px}.about p:last-child{margin:0}
+.fact{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.fact:last-child{border:0}.fact span{color:var(--muted)}.fact b{text-align:right}
+.big{font-size:2.6rem;font-weight:800;color:var(--em);line-height:1}
+.card h3{margin:0 0 6px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(16,185,129,.12);color:var(--em);font-size:1.3rem;margin-bottom:16px}
+.tag{display:inline-block;margin-top:14px;font-size:.75rem;padding:4px 12px;border-radius:99px;border:1px solid rgba(16,185,129,.4);color:var(--em2)}
+.bar{height:6px;border-radius:6px;background:var(--line);margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--em),var(--em2));border-radius:6px;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.intern{border-color:rgba(16,185,129,.45);background:linear-gradient(135deg,rgba(16,185,129,.09),var(--card) 60%);display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start}
+.intern h3{font-size:1.5rem}.intern .ico{width:64px;height:64px;font-size:1.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{padding:12px 22px;border-radius:99px;background:var(--card);border:1px solid var(--line);transition:.3s}
+.chip:hover{border-color:var(--em);color:var(--em2);box-shadow:0 0 22px rgba(16,185,129,.2);transform:translateY(-3px)}
+.contact{text-align:center;border-radius:24px;padding:56px 24px;background:radial-gradient(circle at 50% 0,rgba(16,185,129,.18),var(--card) 65%);border:1px solid var(--line)}
+.contact p{color:var(--muted);max-width:480px;margin:0 auto 26px}
+.mail{display:block;margin-top:22px;font-size:clamp(1rem,3.6vw,1.35rem);color:var(--em2);word-break:break-all}
+.mail:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:860px){
+.g3{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}
+.burger{display:block}
+.links{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .4s}
+.links.open{max-height:380px}.links li a{display:block;padding:14px 22px}
+section{padding:72px 0}}
+@media(max-width:560px){.g3,.g2{grid-template-columns:1fr}.intern{grid-template-columns:1fr}.hero{min-height:86vh}.btn{flex:1;text-align:center}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+<a href="#home" class="logo">Poorna Sri<span>.</span></a>
+<button class="burger" id="bg" aria-label="Open menu">☰</button>
+<ul class="links" id="lk">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#internship">Internship</a></li><li><a href="#strengths">Strengths</a></li><li><a href="#contact">Contact</a></li>
+</ul></div></nav>
+
+<header class="hero" id="home"><div class="wrap">
+<span class="pill"><i></i> Second-year B.Sc. IT student</span>
+<h1>Hi, I’m <em>Poorna Sri M</em></h1>
+<p class="lead">An Information Technology student who enjoys learning new technical skills and exploring web development. I’m building my foundation step by step and growing through hands-on internship experience.</p>
+<div class="btns"><a class="btn p" href="#contact">Get in Touch</a><a class="btn s" href="#about">Learn More About Me</a></div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<div class="eyebrow rv">About Me</div><h2 class="rv">A curious and steady learner</h2>
+<div class="about">
+<div class="card rv"><p>I’m Poorna Sri M, a second-year B.Sc. Information Technology student at Nandha Arts and Science College. I’m interested in technology and enjoy understanding how things work.</p>
+<p>I stay calm under pressure, motivate myself to keep improving, and I’m always willing to learn something new. I’m currently gaining practical exposure through an internship at InAmigos Foundation.</p></div>
+<div class="card rv">
+<div class="fact"><span>Name</span><b>Poorna Sri M</b></div>
+<div class="fact"><span>Degree</span><b>B.Sc. Information Technology</b></div>
+<div class="fact"><span>Year</span><b>Second year</b></div>
+<div class="fact"><span>Status</span><b>Intern, InAmigos Foundation</b></div>
+</div></div></div></section>
+
+<section id="education"><div class="wrap">
+<div class="eyebrow rv">Education</div><h2 class="rv">Academic background</h2>
+<div class="card rv" style="margin-bottom:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+<div class="ico" style="margin:0">🎓</div>
+<div><h3>B.Sc. Information Technology</h3><p>Nandha Arts and Science College · Second-year student</p></div></div>
+<div class="grid g3">
+<div class="card rv"><div class="big">67%</div><h3 style="margin-top:12px">10th Standard</h3><div class="bar"><i data-w="67"></i></div></div>
+<div class="card rv"><div class="big">71.16%</div><h3 style="margin-top:12px">11th Standard</h3><div class="bar"><i data-w="71.16"></i></div></div>
+<div class="card rv"><div class="big">74%</div><h3 style="margin-top:12px">Current College</h3><div class="bar"><i data-w="74"></i></div></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="eyebrow rv">Skills</div><h2 class="rv">What I’m learning</h2>
+<div class="grid g3" id="skillGrid"></div>
+</div></section>
+
+<section id="internship"><div class="wrap">
+<div class="eyebrow rv">Internship</div><h2 class="rv">Practical experience</h2>
+<div class="card intern rv">
+<div class="ico">💼</div>
+<div><h3>InAmigos Foundation</h3>
+<p>I’m currently doing an internship at InAmigos Foundation. It is helping me gain real-world exposure, build professional habits and apply my learning from college in a practical environment.</p>
+<span class="tag">Currently ongoing</span></div></div>
+</div></section>
+
+<section id="strengths"><div class="wrap">
+<div class="grid g2">
+<div class="rv"><div class="eyebrow">Strengths</div><h2>Personal strengths</h2>
+<div class="grid">
+<div class="card"><div class="ico">🌿</div><h3>Calm</h3><p>I stay composed and think clearly, even when things get busy.</p></div>
+<div class="card"><div class="ico">🚀</div><h3>Self-motivation</h3><p>I take initiative to keep learning and improving on my own.</p></div>
+<div class="card"><div class="ico">📚</div><h3>Willingness to learn</h3><p>I’m open to new ideas, tools and feedback.</p></div>
+</div></div>
+<div class="rv"><div class="eyebrow">Interests</div><h2>What I enjoy</h2>
+<div class="chips"><span class="chip">Web Development</span><span class="chip">Learning new technical skills</span><span class="chip">Personal development</span></div>
+</div></div></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="eyebrow rv" style="text-align:center">Contact</div>
+<h2 class="rv" style="text-align:center">Let’s connect</h2>
+<div class="contact rv">
+<p>I’m happy to hear from you. Send me an email and I’ll get back to you.</p>
+<a class="btn p" href="mailto:poornasri3710@gmail.com" style="display:inline-block">✉ Send an Email</a>
+<a class="mail" href="mailto:poornasri3710@gmail.com">poornasri3710@gmail.com</a>
+</div></div></section>
+
+<footer><div class="wrap">© <span id="y">2026</span> Poorna Sri M · B.Sc. Information Technology</div></footer>
+
+<script>
+// Skills: only what is known from the profile. Add more items here when you have your list.
+var skills=[
+{i:"💻",t:"Information Technology",d:"Core subjects from my B.Sc. IT degree.",l:"Student level"},
+{i:"🌐",t:"Web Development",d:"An area I’m interested in and learning step by step.",l:"Beginner"},
+{i:"🌱",t:"Continuous Learning",d:"Regularly exploring new technical skills.",l:"Ongoing"}
+];
+document.getElementById("skillGrid").innerHTML=skills.map(function(s){return '<div class="card rv"><div class="ico">'+s.i+'</div><h3>'+s.t+'</h3><p>'+s.d+'</p><span class="tag">'+s.l+'</span></div>'}).join("");
+document.getElementById("y").textContent=new Date().getFullYear();
+var bg=document.getElementById("bg"),lk=document.getElementById("lk");
+bg.onclick=function(){lk.classList.toggle("open")};
+lk.addEventListener("click",function(e){if(e.target.tagName==="A")lk.classList.remove("open")});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-w]").forEach(function(b){b.style.width=b.dataset.w+"%"});io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%3)*90+"ms";io.observe(el)});
+var secs=document.querySelectorAll("section[id],header[id]"),as=document.querySelectorAll(".links a");
+addEventListener("scroll",function(){var c="home";secs.forEach(function(s){if(scrollY>=s.offsetTop-120)c=s.id});as.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+c)})},{passive:true});
+</script>
+</body>
+</html>
